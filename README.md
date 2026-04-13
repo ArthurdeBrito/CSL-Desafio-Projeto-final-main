@@ -1,77 +1,140 @@
 # 📰 Portal de Notícias Esportivas
 
+> Plataforma web para publicação e gerenciamento de notícias esportivas, com área administrativa por usuário e página principal pública.
+
+---
+
 ## 📌 Sobre o Projeto
-Este projeto é um *portal de notícias voltado para esportes*, onde usuários podem se cadastrar e publicar suas próprias notícias.
 
-A proposta é oferecer uma plataforma simples e moderna, permitindo que cada usuário tenha acesso a uma área administrativa para gerenciar seu conteúdo.
+O **Portal de Notícias Esportivas** é uma aplicação web desenvolvida em PHP que permite que usuários se cadastrem, façam login e publiquem suas próprias notícias esportivas. O conteúdo publicado fica disponível na página principal do portal, acessível a todos os visitantes.
 
-As notícias publicadas são exibidas na *página principal do site*, tornando o conteúdo acessível para todos os visitantes.
+O projeto foi desenvolvido como **desafio final** do curso CSL, com foco em aplicar conceitos de desenvolvimento web full stack.
 
 ---
 
 ## 🚀 Funcionalidades
 
-- Cadastro de usuários
-- Autenticação de usuários
-- Área administrativa (admin) para cada usuário
-- Criação de notícias
-- Publicação de notícias na página principal
-- Interface com visual moderno e atualizado
-- Foco em conteúdo esportivo
+- ✅ Cadastro de novos usuários
+- ✅ Autenticação (login/logout)
+- ✅ Painel administrativo por usuário
+- ✅ Criação e publicação de notícias
+- ✅ Página principal pública com listagem de notícias
+- ✅ Interface moderna e responsiva
+- ✅ Gerenciamento de conteúdo próprio
 
 ---
 
-## 👤 Usuários
+## 🛠️ Tecnologias Utilizadas
 
-Os usuários da plataforma podem:
-
-- Criar uma conta
-- Acessar o painel administrativo
-- Publicar suas próprias notícias
-- Gerenciar o conteúdo criado
+| Tecnologia | Uso |
+|---|---|
+| PHP | Back-end e lógica da aplicação |
+| CSS | Estilização e layout |
+| JavaScript | Interatividade no front-end |
 
 ---
 
-## 📰 Notícias
+## 📂 Estrutura do Projeto
 
-- As notícias são criadas pelos usuários autenticados
-- Após publicadas, ficam disponíveis na página principal
-- O conteúdo é voltado exclusivamente para esportes
+```
+CSL-Desafio-Projeto-final-main/
+├── projeto-final/
+│   ├── admin/          # Área administrativa dos usuários
+│   ├── assets/         # CSS, JS e imagens
+│   └── ...             # Demais arquivos PHP
+└── README.md
+```
+
+---
+
+## ⚙️ Como Executar o Projeto
+
+### Pré-requisitos
+
+- PHP 7.4 ou superior
+- Servidor web (Apache ou Nginx) — recomendado via [XAMPP](https://www.apachefriends.org/) ou [Laragon](https://laragon.org/)
+- MySQL / MariaDB
+
+### Passo a passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/ArthurdeBrito/CSL-Desafio-Projeto-final-main.git
+   ```
+
+2. **Mova a pasta do projeto para o diretório do servidor:**
+   ```bash
+   # Exemplo com XAMPP (Windows)
+   cp -r CSL-Desafio-Projeto-final-main/projeto-final C:/xampp/htdocs/portal-noticias
+   ```
+
+3. **Importe o banco de dados:**
+   - Acesse o phpMyAdmin
+   - Crie um banco de dados (ex: `portal_noticias`)
+   - Importe o arquivo `.sql` disponível no projeto
+
+4. **Configure a conexão com o banco:**
+   - Edite o arquivo de configuração (ex: `config.php` ou `conexao.php`) com suas credenciais:
+   ```php
+   define('DB_HOST', 'localhost');
+   define('DB_USER', 'root');
+   define('DB_PASS', '');
+   define('DB_NAME', 'portal_noticias');
+   ```
+
+5. **Acesse no navegador:**
+   ```
+   http://localhost/portal-noticias
+   ```
+
+---
+
+## 👤 Fluxo do Usuário
+
+```
+Visitante
+  └── Visualiza notícias na página principal
+
+Usuário cadastrado
+  └── Faz login
+       └── Acessa painel administrativo
+            ├── Cria notícias
+            ├── Edita notícias próprias
+            └── Gerencia publicações
+```
 
 ---
 
 ## 🎨 Interface
 
-O sistema possui um *visual atualizado e moderno*, com foco em:
+A aplicação conta com um visual moderno, focado em:
 
-- Boa experiência do usuário
-- Leitura agradável
+- Boa experiência de leitura
 - Organização clara das notícias
+- Layout limpo e responsivo
 
 ---
 
-## 📂 Estrutura Geral
+## 🎯 Objetivo do Projeto
 
-O projeto é dividido em duas partes principais:
+Desenvolver uma plataforma funcional onde usuários possam compartilhar notícias esportivas de forma simples, aplicando na prática os conceitos de:
 
-- *Frontend:* responsável pela interface e exibição das notícias
-- *Admin:* área restrita onde usuários gerenciam suas publicações
-
----
-
-## 🎯 Objetivo
-
-Criar uma plataforma onde usuários possam compartilhar notícias esportivas de forma simples, com um ambiente organizado e acessível para leitura.
+- Desenvolvimento back-end com PHP
+- Integração com banco de dados
+- Autenticação e controle de sessão
+- Estilização com CSS
+- Manipulação do DOM com JavaScript
 
 ---
 
-## 📌 Observações
+## 👨‍💻 Autor
 
-- O sistema é focado em conteúdo esportivo
-- Cada usuário possui autonomia para gerenciar suas próprias notícias
-- As publicações são centralizadas na página principal
+**Arthur de Brito da Silva**
+
+- GitHub: [@ArthurdeBrito](https://github.com/ArthurdeBrito)
 
 ---
 
 ## 📄 Licença
-Arthur de brito da silva
+
+Este projeto está sob uso pessoal do autor. Para mais informações, entre em contato.
